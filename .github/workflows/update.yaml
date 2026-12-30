@@ -10,7 +10,7 @@ jobs:
     - name: "Checkout rsdk"
       uses: "actions/checkout@v7"
       with:
-        ref: "36881bae0cc87c58e09d0a4c88d5e1cc2edbf8cb"
+        ref: "0c9ac0f2ada665defbcebf03bde4f40bbc6f6c7e"
         repository: "RadxaOS-SDK/rsdk"
     - name: "Checkout current repo"
       uses: "actions/checkout@v7"
